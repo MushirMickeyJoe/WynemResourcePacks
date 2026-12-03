@@ -128,4 +128,12 @@
     "download": "https://mediafilez.forgecdn.net/files/4418/813/Mickey_Joe%27s_Barely_Default_V.8.zip",
     "author": "118504150978789376"
   }
+  "clean-pvp-16x": {
+      "download": "https://cdn.modrinth.com/data/aRYeNvAG/versions/ammcpAh0/Clean-PvP-16x-Minecraft-1.21.11.zip?mr_download_reason=standalone"
+      "author": "1490386580697911337"
+  }
+  "void-crystal-16x": {
+      "download": "https://cdn.modrinth.com/data/nZOFBxoj/versions/59dDgrVB/Void-Crystal-16x-Java-1.21.11.zip?mr_download_reason=standalone"
+      "author": "1490386580697911337"
+  }
 }
