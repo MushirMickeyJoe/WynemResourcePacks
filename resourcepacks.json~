@@ -1,0 +1,131 @@
+{
+  "f8thful": {
+    "download": "https://github.com/ewanhowell5195/F8thful/archive/refs/heads/main.zip",
+    "author": "519179484340027392"
+  },
+  "4thful": {
+    "download": "https://github.com/ewanhowell5195/4thful/archive/refs/heads/main.zip",
+    "author": "519179484340027392"
+  },
+  "dokucraft_light": {
+    "download": "https://github.com/Dokucraft/Dokucraft-Light/archive/refs/heads/master.zip",
+    "author": [
+      "144918157377798144",
+      "146053934182694914",
+      "178394162381455360"
+    ],
+    "alias": "dokucraft"
+  },
+  "dokucraft_high": {
+    "download": "https://github.com/Dokucraft/Dokucraft-High/archive/refs/heads/master.zip",
+    "author": [
+      "144918157377798144",
+      "146053934182694914",
+      "178394162381455360"
+    ]
+  },
+  "dokucraft_dark": {
+    "download": "https://github.com/Dokucraft/Dokucraft-Dark/archive/refs/heads/master.zip",
+    "author": [
+      "144918157377798144",
+      "146053934182694914",
+      "178394162381455360"
+    ]
+  },
+  "dokucraft_dwarven": {
+    "download": "https://github.com/Dokucraft/Dokucraft-Dwarven/archive/refs/heads/master.zip",
+    "author": [
+      "144918157377798144",
+      "146053934182694914",
+      "178394162381455360"
+    ]
+  },
+  "faithful_32x": {
+    "download": "https://database.faithfulpack.net/packs/32x-Java/Experimental/Faithful%2032x%20-%20java-latest%20Experimental.zip",
+    "author": [
+      "360249987927638016",
+      "865560086952280084",
+      "672989591283695618",
+      "340497757410295808",
+      "207471947662098432",
+      "838924839086981130",
+      "331073143613423616",
+      "473860522710794250",
+      "401627057915691009"         
+    ],
+    "alias": "faithful"
+  },
+  "faithful_64x": {
+    "download": "https://database.faithfulpack.net/packs/64x-Java/Experimental/Faithful%2064x%20-%20java-latest%20Experimental.zip",
+    "author": [
+      "360249987927638016",
+      "865560086952280084",
+      "672989591283695618",
+      "340497757410295808",
+      "207471947662098432",
+      "838924839086981130",
+      "331073143613423616",
+      "473860522710794250",
+      "401627057915691009"         
+    ]
+  },
+  "classic_faithful_32x": {
+    "download": "https://database.faithfulpack.net/packs/Classic-32x-Java/Jappa/Classic%20Faithful%2032x%20Jappa%20-%20java-latest.zip",
+    "author": [
+      "360249987927638016",
+      "865560086952280084",
+      "672989591283695618",
+      "340497757410295808",
+      "207471947662098432",
+      "838924839086981130",
+      "331073143613423616",
+      "473860522710794250",
+      "401627057915691009"         
+    ],
+    "alias": "classic_faithful"
+  },
+  "classic_faithful_64x": {
+    "download": "https://database.faithfulpack.net/packs/Classic-64x-Java/Jappa/Classic%20Faithful%2064x%20Jappa%20-%20java-latest.zip",
+    "author": [
+      "360249987927638016",
+      "865560086952280084",
+      "672989591283695618",
+      "340497757410295808",
+      "207471947662098432",
+      "838924839086981130",
+      "331073143613423616",
+      "473860522710794250",
+      "401627057915691009"         
+    ]
+  },
+  "classic_faithful_32x_programmer_art": {
+    "download": "https://database.faithfulpack.net/packs/Classic-32x-Java/Programmer%20Art/Classic%20Faithful%2032x%20Programmer%20Art%20-%20java-latest.zip",
+    "author": [
+      "360249987927638016",
+      "865560086952280084",
+      "672989591283695618",
+      "340497757410295808",
+      "207471947662098432",
+      "838924839086981130",
+      "331073143613423616",
+      "473860522710794250",
+      "401627057915691009"         
+    ]
+  },
+  "barebones": {
+    "download": "https://github.com/RobotPantaloons/Bare-Bones-Java/archive/refs/heads/master.zip",
+    "author": [
+      "588425966804533421",
+      "203612537118261248"
+    ]
+  },
+  "faithless_16x": {
+    "download": "https://mediafilez.forgecdn.net/files/4390/741/.Faithless1.20.zip",
+    "author": "298438575756935181",
+    "alias": "faithless"
+  },
+  "barely_default": {
+    "download": "https://mediafilez.forgecdn.net/files/4418/813/Mickey_Joe%27s_Barely_Default_V.8.zip",
+    "author": "118504150978789376"
+  }
+}
